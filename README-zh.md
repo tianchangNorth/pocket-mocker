@@ -190,6 +190,7 @@ PocketMock 内置强大的智能生成器，使用简单语法即可生成逼真
 | `@guid` | 唯一标识 | `"f47ac..."` |
 | `@name` | 随机姓名 | `"张三"` |
 | `@email` | 邮箱地址 | `"user@example.com"` |
+| `@mac` | 随机 MAC 地址 | `@mac` → `02:1a:2b:3c:4d:5e` |
 | `@integer(min,max)` | 随机整数 | `@integer(1,100)` → `42` |
 | `@pick(A,B,C)` | 随机选择 | `@pick(苹果,香蕉)` → `"苹果"` |
 | `@image(100x100)` | 占位图片 | `"https://via.placeholder.com/100x100"` |

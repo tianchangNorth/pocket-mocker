@@ -164,6 +164,7 @@ export default defineConfig({
 | `@phone(prefix)` | 随机电话号码 | `@phone(+86)` |
 | `@username` | 随机用户名 | `"happy_cat_123"` |
 | `@ip` | 随机 IP 地址 (支持 v6) | `@ip` 或 `@ip(v6)` |
+| `@mac` | 随机 MAC 地址 | `@mac` → `02:1a:2b:3c:4d:5e` |
 | `@address(country)` | 随机地址对象 | `@address(US)` |
 | `@company(industry)` | 随机公司对象 | `@company(Tech)` |
 
