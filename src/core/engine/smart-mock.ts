@@ -46,6 +46,8 @@ const generators: Record<string, MockGenerator> = {
     }
   },
 
+  mac: () => faker.internet.mac(),
+
   ip: (args?: string) => {
     if (['6', 'IPv6', 'ipv6', 'v6'].includes(args as string)) {
       return faker.internet.ipv6();

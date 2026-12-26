@@ -195,6 +195,7 @@ PocketMock includes a powerful **Smart Mock Generator** that allows you to creat
 | `@username` | Random Username | `"cool_coder"` |
 | `@email` | Email Address | `"user@example.com"` |
 | `@ip` | Random IP (v4/v6) | `@ip` → `192.168.1.1` |
+| `@mac` | Random MAC address | `@mac` → `02:1a:2b:3c:4d:5e` |
 | `@integer(min,max)` | Random Integer | `@integer(1,100)` → `42` |
 | `@pick(A,B,C)` | Random Choice | `@pick(apple,banana)` → `"apple"` |
 | `@image(100x100)` | Placeholder Image | `"https://via.placeholder.com/100x100"` |

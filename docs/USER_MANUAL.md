@@ -164,6 +164,7 @@ In the JSON editor, PocketMocker supports special syntax to generate random data
 | `@phone(prefix)` | Random phone number | `@phone(+86)` |
 | `@username` | Random username | `"happy_cat_123"` |
 | `@ip` | Random IP address (supports v6) | `@ip` or `@ip(v6)` |
+| `@mac` | Random MAC address | `@mac` → `02:1a:2b:3c:4d:5e` |
 | `@address(country)` | Random address object | `@address(US)` |
 | `@company(industry)` | Random company object | `@company(Tech)` |
 

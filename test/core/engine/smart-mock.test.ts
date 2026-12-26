@@ -270,6 +270,17 @@ describe('generateMockData', () => {
     expect(result.username.length).toBeLessThanOrEqual(20);
   });
 
+  it('should generate MAC addresses in device lists', () => {
+    const result = generateMockData({
+      'devices|3': { address: '@mac' }
+    });
+
+    expect(result.devices).toHaveLength(3);
+    for (const device of result.devices) {
+      expect(device.address).toMatch(/^([0-9a-f]{2}:){5}[0-9a-f]{2}$/i);
+    }
+  });
+
   it('should generate IPv4 address by default', () => {
     const template = {
       ip: '@ip'
